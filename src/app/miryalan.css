@@ -47,7 +47,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 
 .hero-title{
   font-family:var(--ff-d);
-  font-size:clamp(.5rem,5vw,4.5rem);
+  font-size:clamp(2rem,6.2vw,4.8rem);
   font-weight:900;
   line-height:1.05;
   letter-spacing:.04em;
@@ -229,10 +229,12 @@ footer{background:var(--deep);border-top:1px solid var(--border);position:relati
 .mobile-menu a{font-family:var(--ff-m);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);text-decoration:none}
 @media(max-width:900px){
   .nav-links{display:none}.hamburger{display:flex}
+  .nav-cta{display:none}
   .hero{text-align:left;align-items:flex-start;padding:7.5rem 5vw 5rem}
   #three-canvas{left:auto;right:-30%;width:120%;opacity:.45}
   .hero-geo{left:35%;right:-15%}
   .hero-content{margin:0;max-width:min(92vw,560px);padding-right:0}
+  .hero-title{font-size:clamp(2.2rem,10vw,3.8rem)}
   .hero-desc{margin:0 auto 3rem}
   .hero-actions{justify-content:flex-start}
   .orbit-2,.orbit-3{display:none}
@@ -252,6 +254,7 @@ footer{background:var(--deep);border-top:1px solid var(--border);position:relati
   .hero-geo{display:none}
   .hero-content{max-width:100%}
   .hero-eyebrow{font-size:.55rem;letter-spacing:.2em}
+  .hero-title{font-size:clamp(2rem,11.5vw,3rem);line-height:1.08}
   .hero-sub{font-size:.75rem;letter-spacing:.1em}
   .hero-desc{font-size:.95rem;margin:0 0 2rem}
   .footer-inner{grid-template-columns:1fr}
@@ -262,7 +265,24 @@ footer{background:var(--deep);border-top:1px solid var(--border);position:relati
   .section-inner{padding:4rem 5vw}
   .stats-grid{grid-template-columns:1fr}
   .stat-item{border-right:none}
-  #ai-panel{width:calc(100vw - 2rem);right:1rem}
+  #ai-btn{bottom:1rem;right:1rem}
+  #ai-panel{
+    top:0;
+    right:0;
+    bottom:0;
+    left:0;
+    width:100vw;
+    max-width:100vw;
+    max-height:100vh;
+    height:100vh;
+    border:none;
+    transform:translateY(100%);
+    border-radius:0;
+    z-index:1200;
+  }
+  #ai-panel.open{transform:translateY(0)}
+  .ai-messages{max-height:none;min-height:0}
+  .ai-powered{padding:.55rem}
 }
 
 @media(max-width:360px){
@@ -273,12 +293,11 @@ footer{background:var(--deep);border-top:1px solid var(--border);position:relati
   .hero{padding:6.5rem .75rem 3.5rem}
   #three-canvas{display:none}
   .hero-geo{display:none}
-  .hero-title{font-size:clamp(1.5rem,8vw,2.2rem)}
+  .hero-title{font-size:clamp(1.75rem,10vw,2.4rem)}
   .hero-sub{font-size:.66rem}
   .hero-desc{font-size:.88rem;line-height:1.55}
   .btn-primary,.btn-outline{font-size:.62rem;letter-spacing:.08em}
   .section-inner{padding:3.2rem .75rem}
   #ai-btn{bottom:1rem;right:1rem;width:52px;height:52px}
-  #ai-panel{right:.5rem;bottom:4.6rem;width:calc(100vw - 1rem)}
 }
 
